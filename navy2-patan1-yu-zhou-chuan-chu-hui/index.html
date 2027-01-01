@@ -275,7 +275,10 @@ footer .hub-back-footer{display:inline-flex;margin-bottom:6px;text-decoration:no
 .bottombar.hide{transform:translateY(110%);opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.bottombar{transition:none}.step{transition:none}}
 /* --- line-break refinement: natural Japanese phrase breaks at 390px / 1440px --- */
-.nw{white-space:nowrap}
+.nw{white-space:nowrap;word-break:keep-all}
+/* round 3: address / proper nouns must never split (atomic inline-block chunk) */
+.keep{display:inline-block;white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
+.btn,.say{word-break:keep-all}
 body{line-break:strict;word-break:auto-phrase;text-wrap:pretty}
 p,li,dd,dt,td,th,figcaption,summary,legend,.fact span,footer span,.status,.lead,.note,.proof,.img-note,.info .row,.route li,.sim-out p,.sim-break,.cover-card figcaption,.ph figcaption{word-break:auto-phrase;text-wrap:pretty}
 h1,h2,h3,.ticket .amt{word-break:auto-phrase;text-wrap:balance}
@@ -330,7 +333,7 @@ header{max-width:100vw;overflow-x:clip}
   <div class="fact"><strong>3<small>分</small></strong><span><span class="nw">横浜駅西口</span><span class="nw">から徒歩</span></span></div>
   <div class="fact"><strong>30<small>席</small></strong><span><span class="nw">円盤型</span><span class="nw">カウンター</span></span></div>
   <div class="fact"><strong>40<small>名以上</small></strong><span><span class="nw">在籍</span><span class="nw">メイドロイド</span></span></div>
-  <div class="fact"><strong>1<small>位</small></strong><span><span class="nw">横浜コンカフェ</span><span class="nw">人気</span><span class="nw">ランキング</span><span class="nw">週間</span></span><span class="src"><span class="nw">ポケパラ集計・</span><span class="nw">11/20〜26</span></span></div>
+  <div class="fact"><strong>1<small>位</small></strong><span><span class="nw">横浜コンカフェ</span><span class="nw">人気</span><span class="keep">ランキング</span><span class="nw">週間</span></span><span class="src"><span class="keep">ポケパラ集計・</span><span class="nw">11/20〜26</span></span></div>
   <div class="fact"><strong>2<small>作品</small></strong><span><span class="nw">ドラマの</span><span class="nw">ロケ地</span></span><span class="src"><span class="nw">『ネメシス』</span><span class="nw">『キワドい2人』</span></span></div>
 </div></div>
 
@@ -341,8 +344,8 @@ header{max-width:100vw;overflow-x:clip}
     <p class="lead rv"><span class="nw">コンカフェが</span><span class="nw">初めてでも</span><span class="nw">大丈夫。</span><span class="nw">入店から</span><span class="nw">お会計までの</span><span class="nw">流れを</span><span class="nw">先に知っておけば、</span><b class="nw">予算の心配なく</b><span class="nw">楽しめます。</span></p>
     <div class="steps">
       <article class="step"><p class="no">STEP 01</p><h3><span class="nw">入店して、</span><span class="nw">ひと言</span></h3>
-        <p><span class="nw">小安ビル4Fへ</span><span class="nw">上がったら、</span><span class="nw">スタッフに</span><span class="nw">初回であることを</span><span class="nw">伝えてください。</span><span class="nw">ポケパラの</span><span class="nw">クーポンで</span><b class="nw">ファースト60分2,200円</b><span class="nw">になります。</span></p>
-        <span class="say">「ポケパラ見ました」</span></article>
+        <p><span class="keep">小安ビル4Fへ</span><span class="nw">上がったら、</span><span class="nw">スタッフに</span><span class="nw">初回であることを</span><span class="nw">伝えてください。</span><span class="keep">ポケパラの</span><span class="nw">クーポンで</span><b class="nw">ファースト60分2,200円</b><span class="nw">になります。</span></p>
+        <span class="say keep">「ポケパラ見ました」</span></article>
       <article class="step"><p class="no">STEP 02</p><h3><span class="nw">60分、</span><span class="nw">飲み放題</span></h3>
         <p><span class="nw">カウンター30席の</span><span class="nw">宇宙空間で、</span><span class="nw">メイドロイドと</span><span class="nw">お酒・ゲーム・</span><span class="nw">カラオケ・ダーツを。</span><span class="nw">お一人でも、</span><span class="nw">友達同士でも、</span><b class="nw">団体様も大歓迎</b>です。</p></article>
       <article class="step"><p class="no">STEP 03</p><h3><span class="nw">延長は自動、</span><span class="nw">お会計は</span><span class="nw">明朗に</span></h3>
@@ -415,13 +418,13 @@ header{max-width:100vw;overflow-x:clip}
   <div class="wrap">
     <div class="sec-head rv" style="justify-content:center;text-align:center"><span class="sec-no">02 / ORBIT — Q&amp;A</span><h2><span class="nw">初めての</span><span class="nw"><span class="hl">不安</span>に</span><span class="nw">答えます</span></h2></div>
     <div class="faq">
-      <details class="rv"><summary><span><span class="nw">定休日は</span><span class="nw">いつですか？</span></span></summary><p><b class="nw">月曜定休</b>です。<span class="nw">火〜金は</span><b class="nw">16:00〜LAST</b>、<span class="nw">土日祝は</span><b class="nw">14:00〜LAST</b>。<span class="nw">年末年始など</span><span class="nw">特別営業日は</span><span class="nw">ポケパラの</span><span class="nw">営業カレンダーを</span><span class="nw">ご確認ください。</span></p></details>
+      <details class="rv"><summary><span><span class="nw">定休日は</span><span class="nw">いつですか？</span></span></summary><p><b class="nw">月曜定休</b>です。<span class="nw">火〜金は</span><b class="nw">16:00〜LAST</b>、<span class="nw">土日祝は</span><b class="nw">14:00〜LAST</b>。<span class="nw">年末年始など</span><span class="nw">特別営業日は</span><span class="keep">ポケパラの</span><span class="nw">営業カレンダーを</span><span class="nw">ご確認ください。</span></p></details>
       <details class="rv"><summary><span><span class="nw">延長は</span><span class="nw">どうなりますか？</span></span></summary><p><span class="nw">全時間帯・</span><b class="nw">自動延長制</b>です。<span class="nw">60分ごとに</span><span class="nw">セット料金が</span><span class="nw">加算され、</span><span class="nw">SC15%・TAX10%</span>が<span class="nw">別途かかります。</span><span class="nw">帰る</span><span class="nw">タイミングで</span><span class="nw">スタッフに</span><span class="nw">声をかけてください。</span><span class="nw">次の</span><span class="nw">料金シミュレーターで</span><span class="nw">総額の目安を</span><span class="nw">確認してから</span><span class="nw">来店すると</span><span class="nw">安心です。</span></p></details>
       <details class="rv"><summary><span><span class="nw">年齢制限は</span><span class="nw">ありますか？</span></span></summary><p><span class="nw">お酒の提供は</span><b class="nw">20歳以上</b>の<span class="nw">方のみです。</span><span class="nw">入店可能な</span><span class="nw">年齢の詳細は、</span><span class="nw">来店前に</span><span class="nw">店舗（<b>045-314-3736</b>）へ</span><span class="nw">ご確認ください。</span></p></details>
       <details class="rv"><summary><span><span class="nw">予約は</span><span class="nw">必要ですか？</span></span></summary><p><span class="nw">通常は</span><span class="nw">予約なしで</span><span class="nw">入店できます。</span><span class="nw">団体様は</span><span class="nw">事前に</span><span class="nw">ご連絡いただくと</span><span class="nw">入店が</span><span class="nw">スムーズです</span><span class="nw">（<b>045-314-3736</b>）。</span><span class="nw">週末など</span><span class="nw">混雑時は</span><span class="nw">初回クーポンの</span><span class="nw">利用を</span><span class="nw">お断りする</span><span class="nw">場合があります。</span></p></details>
       <details class="rv"><summary><span><span class="nw">一人でも</span><span class="nw">大丈夫ですか？</span></span></summary><p>はい。<span class="nw">カウンター30席で、</span><span class="nw">お一人様から</span><span class="nw">団体様まで</span><span class="nw">対応しています。</span><span class="nw">まずは</span><span class="nw">初回60分で</span><span class="nw">雰囲気を</span><span class="nw">試すのが</span><span class="nw">おすすめです。</span></p></details>
       <details class="rv"><summary><span><span class="nw">女性だけでも</span><span class="nw">入れますか？</span></span></summary><p><span class="nw">女性料金は</span><b class="nw">60分1,650円</b><span class="nw">（飲み放題）です。</span><span class="nw">女性同士の</span><span class="nw">来店も</span><span class="nw">歓迎されています。</span></p></details>
-      <details class="rv"><summary><span><span class="nw">初回クーポンは</span><span class="nw">どう使いますか？</span></span></summary><p><span class="nw">入店時に</span><b class="nw">「ポケパラ見ました」</b>と<span class="nw">伝えてください。</span><span class="nw">初回ご来店時のみ</span><span class="nw">有効で、</span><span class="nw">他の割引との</span><span class="nw">併用は</span><span class="nw">できません。</span></p></details>
+      <details class="rv"><summary><span><span class="nw">初回クーポンは</span><span class="nw">どう使いますか？</span></span></summary><p><span class="nw">入店時に</span><b class="keep">「ポケパラ見ました」</b>と<span class="nw">伝えてください。</span><span class="nw">初回ご来店時のみ</span><span class="nw">有効で、</span><span class="nw">他の割引との</span><span class="nw">併用は</span><span class="nw">できません。</span></p></details>
     </div>
     <div class="scene-next"><a href="#system">料金へ<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38e1ff" stroke-width="2" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a></div>
   </div>
@@ -431,13 +434,13 @@ header{max-width:100vw;overflow-x:clip}
 <section id="system">
   <div class="wrap">
     <div class="sec-head rv"><span class="sec-no">03 / PRICE — SYSTEM</span><h2><span class="nw">基本料金は、</span><span class="hl nw">入る前に</span><span class="nw">確認できます。</span></h2></div>
-    <p class="lead rv"><span class="nw">60分飲み放題の</span><span class="nw">シンプルな</span><span class="nw">セット制。</span><span class="nw">初回の方は</span><span class="nw">ポケパラの</span><span class="nw">クーポン提示で</span><span class="nw">お得に</span><span class="nw">搭乗できます。</span></p>
+    <p class="lead rv"><span class="nw">60分飲み放題の</span><span class="nw">シンプルな</span><span class="nw">セット制。</span><span class="nw">初回の方は</span><span class="keep">ポケパラの</span><span class="nw">クーポン提示で</span><span class="nw">お得に</span><span class="nw">搭乗できます。</span></p>
     <div class="price-grid">
       <article class="ticket first rv">
         <p class="tag">FIRST VISIT COUPON</p>
         <p class="amt"><span class="nw"><small>¥</small>2,200</span> <span class="per"><span class="nw">/ 60分・飲み放題</span></span></p>
         <p><span class="nw">初回限定</span><span class="nw">ファーストセット</span><span class="nw">（男性）</span></p>
-        <ul><li><span class="nw">「ポケパラ見た」で</span><span class="nw">適用</span></li><li><span class="nw">初回ご来店時のみ</span><span class="nw">有効</span></li><li><span class="nw">他の割引との</span><span class="nw">併用不可</span></li><li><span class="nw">混雑時は</span><span class="nw">利用を</span><span class="nw">お断りする</span><span class="nw">場合あり</span></li></ul>
+        <ul><li><span class="keep">「ポケパラ見た」で</span><span class="nw">適用</span></li><li><span class="nw">初回ご来店時のみ</span><span class="nw">有効</span></li><li><span class="nw">他の割引との</span><span class="nw">併用不可</span></li><li><span class="nw">混雑時は</span><span class="nw">利用を</span><span class="nw">お断りする</span><span class="nw">場合あり</span></li></ul>
       </article>
       <article class="ticket normal rv">
         <p class="tag">REGULAR SET</p>
@@ -450,7 +453,7 @@ header{max-width:100vw;overflow-x:clip}
     <div class="table-wrap rv">
       <table>
         <caption>明朗会計表</caption>
-        <tr><th scope="row"><span class="nw">初回（男性）</span></th><td><b class="nw">60分 ¥2,200</b><span class="nw">・飲み放題</span><span class="nw">（ポケパラクーポン</span><span class="nw">提示時）</span></td></tr>
+        <tr><th scope="row"><span class="nw">初回（男性）</span></th><td><b class="nw">60分 ¥2,200</b><span class="nw">・飲み放題</span><span class="keep">（ポケパラクーポン</span><span class="nw">提示時）</span></td></tr>
         <tr><th scope="row"><span class="nw">通常（男性）</span></th><td><b class="nw">60分 ¥3,300</b><span class="nw">・飲み放題</span></td></tr>
         <tr><th scope="row"><span class="nw">通常（女性）</span></th><td><b class="nw">60分 ¥1,650</b><span class="nw">・飲み放題</span></td></tr>
         <tr><th scope="row">諸料金</th><td><span class="nw">SC <b>15%</b> ／</span> <span class="nw">TAX <b>10%</b></span> が<span class="nw">別途</span><span class="nw">加算されます</span></td></tr>
@@ -492,8 +495,8 @@ header{max-width:100vw;overflow-x:clip}
     <div class="sec-head rv"><span class="sec-no">04 / LANDING — ACCESS</span><h2><span class="nw">横浜駅西口から、</span><span class="hl nw">徒歩3分。</span></h2></div>
     <div class="access-grid">
       <div class="info rv"><dl>
-        <div class="row"><dt>店名</dt><dd><span class="nw">コンセプトカフェ</span> <span class="nw">NAVY2</span><span class="nw">（ネイビーツー）</span></dd></div>
-        <div class="row"><dt>住所</dt><dd><span class="nw">神奈川県横浜市西区</span><span class="nw">南幸2-7-3</span> <span class="nw">小安ビル4F</span></dd></div>
+        <div class="row"><dt>店名</dt><dd><span class="nw">コンセプトカフェ</span> <span class="nw">NAVY2</span><span class="keep">（ネイビーツー）</span></dd></div>
+        <div class="row"><dt>住所</dt><dd><span class="keep">神奈川県横浜市西区</span><span class="keep">南幸2-7-3</span> <span class="keep">小安ビル4F</span></dd></div>
         <div class="row"><dt>電話</dt><dd><a href="tel:0453143736" style="color:var(--cyan);font-weight:900">045-314-3736</a></dd></div>
         <div class="row"><dt>営業時間</dt><dd><span class="nw">火〜金 16:00〜LAST</span><br><span class="nw">土日祝 14:00〜LAST</span><br><span class="nw">月曜定休</span><span class="nw">（特別営業日あり）</span></dd></div>
         <div class="row"><dt>席数</dt><dd><span class="nw">カウンター30席／</span><span class="nw">カラオケ・ダーツ</span><span class="nw">有り</span></dd></div>
@@ -501,13 +504,13 @@ header{max-width:100vw;overflow-x:clip}
       <div class="info rv">
         <ol class="route">
           <li><b class="nw">横浜駅 西口</b><span class="nw">（相鉄口方面）へ</span><span class="nw">出る</span></li>
-          <li><span class="nw">南幸方面へ</span><b class="nw">徒歩約3分</b>、<span class="nw">小安ビルへ</span></li>
+          <li><span class="nw">南幸方面へ</span><b class="nw">徒歩約3分</b>、<span class="keep">小安ビルへ</span></li>
           <li><span class="nw">エレベーターで</span><b class="nw">4F</b>へ。<span class="nw">扉の先が</span><span class="nw">宇宙船です</span></li>
-          <li><span class="nw">入店時に</span><b class="nw">「ポケパラ見ました」</b>で<span class="nw">初回2,200円</span></li>
+          <li><span class="nw">入店時に</span><b class="keep">「ポケパラ見ました」</b>で<span class="nw">初回2,200円</span></li>
         </ol>
         <div class="cta" style="margin-top:26px">
           <a class="btn btn-p" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%82%AB%E3%83%95%E3%82%A7NAVY2+%E6%A8%AA%E6%B5%9C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%8D%97%E5%B9%B82-7-3" target="_blank" rel="noopener">地図で開く</a>
-          <a class="btn btn-g" href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラで詳細を見る</a>
+          <a class="btn btn-g" href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener"><span class="keep">ポケパラで詳細を見る</span></a>
         </div>
       </div>
     </div>
@@ -525,8 +528,8 @@ header{max-width:100vw;overflow-x:clip}
 
 <footer><div class="wrap">
   <span><a class="hub-back hub-back-footer" href="../navy2-bi-jiao-habu/">← 比較ハブに戻る</a></span>
-  <span><span class="nw">コンセプトカフェ NAVY2</span>｜<span class="nw">横浜市西区南幸2-7-3</span> <span class="nw">小安ビル4F</span>｜<a class="nw" href="tel:0453143736">045-314-3736</a></span>
-  <span><span class="nw">料金・営業時間は</span><a class="nw" href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラ掲載情報</a><span class="nw">（2027年1月時点）に</span><span class="nw">基づきます。</span><span class="nw">最新情報・</span><span class="nw">特別営業日は</span><span class="nw">店舗へ</span><span class="nw">ご確認ください。</span></span>
+  <span><span class="nw">コンセプトカフェ NAVY2</span>｜<span class="keep">横浜市西区南幸2-7-3</span> <span class="keep">小安ビル4F</span>｜<a class="nw" href="tel:0453143736">045-314-3736</a></span>
+  <span><span class="nw">料金・営業時間は</span><a class="keep" href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラ掲載情報</a><span class="nw">（2027年1月時点）に</span><span class="nw">基づきます。</span><span class="nw">最新情報・</span><span class="nw">特別営業日は</span><span class="nw">店舗へ</span><span class="nw">ご確認ください。</span></span>
   <span class="proposal"><span class="nw">本ページは</span><span class="nw">店舗への</span><span class="nw">提案用デザイン案です。</span><span class="nw">公式サイトでは</span><span class="nw">ありません。</span><span class="nw">掲載写真・情報の</span><span class="nw">最終確認は</span><span class="nw">店舗様と</span><span class="nw">行ったうえで</span><span class="nw">公開します。</span></span>
 </div></footer>
 
