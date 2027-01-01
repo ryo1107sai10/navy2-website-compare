@@ -230,6 +230,12 @@ footer .proposal{border:1px dashed var(--line);border-radius:12px;padding:12px 1
 .status{max-width:100%}
 @media(max-width:480px){.status{font-size:12px;padding:7px 12px;gap:7px}.today-label{letter-spacing:.1em;padding-right:7px}}
 .today-label{font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.26em;color:var(--cyan);border-right:1px solid var(--line);padding-right:10px;white-space:nowrap}
+/* back to comparison hub */
+.hub-back{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--cyan);color:var(--cyan);background:rgba(8,16,38,.82);border-radius:999px;padding:10px 18px;font-weight:900;font-size:14px;line-height:1.4;backdrop-filter:blur(6px)}
+.hub-back:hover,.hub-back:focus-visible{background:rgba(56,225,255,.16);color:#fff}
+.hub-back-top{display:block;margin-bottom:14px}
+.hub-back-top .hub-back{min-height:44px}
+footer .hub-back-footer{display:inline-flex;margin-bottom:6px;text-decoration:none;padding:10px 18px}
 .facts .wrap{grid-template-columns:repeat(5,1fr)}
 .fact strong{font-size:clamp(20px,3.4vw,32px)}
 .fact .src{display:block;font-size:11px;color:var(--mut);font-weight:700;margin-top:2px}
@@ -291,6 +297,7 @@ footer .proposal{border:1px dashed var(--line);border-radius:12px;padding:12px 1
     <small>FIRST VISIT</small><strong>¥2,200</strong><em>初回 60分・飲み放題</em>
   </div>
   <div class="wrap hero-in">
+    <div class="hub-back-top"><a class="hub-back" href="../navy2-bi-jiao-habu/">← 比較ハブに戻る</a></div>
     <span class="status"><span class="today-label">今日のNAVY2</span><span class="dot" id="statusDot"></span><span id="statusText">営業時間：火〜金 16:00〜／土日祝 14:00〜</span></span>
     <p class="brand">NAVY<span>2</span> — CONCEPT CAFE</p>
     <h1>宇宙船へ、搭乗。</h1>
@@ -503,6 +510,7 @@ footer .proposal{border:1px dashed var(--line);border-radius:12px;padding:12px 1
 </main>
 
 <footer><div class="wrap">
+  <span><a class="hub-back hub-back-footer" href="../navy2-bi-jiao-habu/">← 比較ハブに戻る</a></span>
   <span>コンセプトカフェ NAVY2｜横浜市西区南幸2-7-3 小安ビル4F｜<a href="tel:0453143736">045-314-3736</a></span>
   <span>料金・営業時間は<a href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラ掲載情報</a>（2027年1月時点）に基づきます。最新情報・特別営業日は店舗へご確認ください。</span>
   <span class="proposal">本ページは店舗への提案用デザイン案です。公式サイトではありません。掲載写真・情報の最終確認は店舗様と行ったうえで公開します。</span>
