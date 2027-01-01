@@ -34,7 +34,7 @@ button{font:inherit;cursor:pointer;min-height:44px}
    最終行の孤立を避ける（text-wrap:pretty）。小書き仮名・句読点の禁則は strict。
    auto-phrase 未対応ブラウザ向けに、数字＋単位と固有名詞は .nb でも保護する。 */
 body{word-break:auto-phrase;line-break:strict;text-wrap:pretty}
-.nb{white-space:nowrap}
+.nb{white-space:nowrap;word-break:keep-all}
 p,li,dd,td,.cap,.ph-p,.note,.sec-head p{text-wrap:pretty}
 h1,h2,h3{text-wrap:balance}
 /* URL・英数字の長い文字列は従来どおり割ってよい */
@@ -255,6 +255,9 @@ td a:hover{text-decoration:underline}
   .proof{grid-template-columns:1fr 1fr}
   .proof .p:last-child{grid-column:1/-1}
   .grid3,.grid2,.strength{grid-template-columns:1fr}
+  .sim{padding:24px 18px}
+  .sim-grid{grid-template-columns:1fr 1.25fr;gap:12px}
+  .sim select{padding:11px 26px 11px 10px;font-size:.94rem}
   .facet{padding:16px}
   .facet-row{grid-template-columns:1fr;gap:6px}
   .facet-row .fl{padding-top:0}
@@ -326,7 +329,7 @@ td a:hover{text-decoration:underline}
     <div class="proof" aria-label="NAVY2の数字の証明">
       <div class="p">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-        <span class="num">徒歩<em>3</em>分</span><span class="cap"><span class="nb">横浜駅西口</span>から／<span class="nb">南幸2-7-3</span> <span class="nb">小安ビル4F</span></span>
+        <span class="num">徒歩<em>3</em>分</span><span class="cap"><span class="nb">横浜駅西口</span>から／<span class="nb">南幸2-7-3 小安ビル4F</span></span>
       </div>
       <div class="p">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
@@ -338,7 +341,7 @@ td a:hover{text-decoration:underline}
       </div>
       <div class="p">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>
-        <span class="num">週間<em>1</em>位</span><span class="cap">横浜コンカフェ人気ランキング（ポケパラ集計 <span class="nb">2026年11月20日〜26日</span>）</span>
+        <span class="num">週間<em>1</em>位</span><span class="cap">横浜コンカフェ人気ランキング（<span class="nb">ポケパラ</span>集計 <span class="nb">2026年11月20日〜26日</span>）</span>
       </div>
       <div class="p">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5v14M17 5v14"/></svg>
@@ -601,7 +604,7 @@ td a:hover{text-decoration:underline}
   <div class="sec-head">
     <span class="no">02 — ANALYSIS</span>
     <h2>店舗分析：何が強くて、<br>どこで損をしているか</h2>
-    <p>ポケパラ店舗ページ（<span class="nb">2027年1月1日</span>確認）と横浜コンカフェ紹介記事をもとに整理しました。数値には出典の確度バッジを付け、食い違うものは「要確認」と明記しています。</p>
+    <p><span class="nb">ポケパラ</span>店舗ページ（<span class="nb">2027年1月1日</span>確認）と横浜コンカフェ紹介記事をもとに整理しました。数値には出典の確度バッジを付け、食い違うものは「要確認」と明記しています。</p>
   </div>
 
   <div class="grid3">
@@ -609,7 +612,7 @@ td a:hover{text-decoration:underline}
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
       <h3>立地 <span class="badge b-ok">確認済み</span></h3>
       <p class="big"><span class="nb">横浜駅西口</span> <span class="nb">徒歩3分</span></p>
-      <p>西区<span class="nb">南幸2-7-3</span> <span class="nb">小安ビル4F</span>。関内・馬車道に集まる横浜のコンカフェの中で、<span class="nb">ターミナル駅</span>直結エリアにいるのは大きな優位。仕事帰り・買い物帰り・遠征のついでに寄れる。</p>
+      <p><span class="nb">西区南幸2-7-3 小安ビル4F</span>。関内・馬車道に<span class="nb">集まる</span>横浜のコンカフェの中で、<span class="nb">ターミナル駅</span>直結エリアにいるのは大きな優位。仕事帰り・買い物帰り・遠征のついでに寄れる。</p>
     </article>
     <article class="card fact rv">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-18 12 12)"/></svg></div>
@@ -639,7 +642,7 @@ td a:hover{text-decoration:underline}
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3 2.9-4.5 5.5-4.5S13.7 16 14.5 19M16 5.4a3.2 3.2 0 0 1 0 5.9M17.8 14.7c1.5.7 2.4 2 2.8 4.3"/></svg></div>
       <h3>キャスト・SNS・求人 <span class="badge b-info">発信は活発</span></h3>
       <p class="big">在籍<span class="nb">40名以上</span>／<span class="nb">SNS3種</span>運用中</p>
-      <p>Xでお給仕リストとイベント、Instagramでキャスト詳細、TikTokで動画。横浜コンカフェ人気ランキング週間1位（ポケパラ集計 <span class="nb">2026年11月20日〜26日</span>）。求人はメイド・男装・アイドルの衣装を訴求中。</p>
+      <p>Xでお給仕リストとイベント、Instagramでキャスト詳細、TikTokで動画。横浜コンカフェ人気ランキング週間1位（<span class="nb">ポケパラ</span>集計 <span class="nb">2026年11月20日〜26日</span>）。求人はメイド・男装・アイドルの衣装を訴求中。</p>
     </article>
   </div>
 
@@ -649,7 +652,7 @@ td a:hover{text-decoration:underline}
       <ul>
         <li><b><span class="nb">駅徒歩3分</span>×<span class="nb">30席</span>×<span class="nb">土日祝14時開店</span></b>の<span class="nb">組み合わせ</span>は横浜で希少。関内勢は<span class="nb">17〜19時</span>開店の夜型が中心</li>
         <li><b>写真映えする空間</b>：円盤カウンターとブルーライトは、来店前に「体験」を売れる</li>
-        <li><b>第三者評価</b>：<span class="nb">週間1位</span>（ポケパラ集計 <span class="nb">2026年11月20日〜26日</span>）、<span class="nb">『ネメシス』</span><span class="nb">『キワドい2人』</span>ロケ地、<span class="nb">『明日カノ』</span>登場</li>
+        <li><b>第三者評価</b>：<span class="nb">週間1位</span>（<span class="nb">ポケパラ</span>集計 <span class="nb">2026年11月20日〜26日</span>）、<span class="nb">『ネメシス』</span><span class="nb">『キワドい2人』</span>ロケ地、<span class="nb">『明日カノ』</span>登場</li>
         <li><b>女性料金が半額・団体歓迎</b>で、男性常連以外の客層を取りに行ける設計</li>
         <li><b>キャスト<span class="nb">40名以上</span>と衣装の幅</b>（男装・執事も）で、推しが見つかる層の厚さ</li>
       </ul>
@@ -673,7 +676,7 @@ td a:hover{text-decoration:underline}
         <tr><td>通常料金</td><td data-l="現在の表記"><span class="nb">60分</span> <span class="nb">男性¥3,300</span>／<span class="nb">女性¥1,650</span>（<span class="nb">SC15%・TAX10%</span>別）</td><td data-l="食い違い">紹介文・旧記事に<span class="nb">¥2,200</span>／<span class="nb">¥1,100</span>が残存</td><td data-l="直し方">総額シミュレーターで「結局いくら」を即答</td></tr>
         <tr><td>営業時間</td><td data-l="現在の表記"><span class="nb">火〜金16:00〜LAST</span>／<span class="nb">土日祝14:00〜LAST</span>／<span class="nb">月曜定休</span></td><td data-l="食い違い">旧記事は<span class="nb">11:00〜</span>、LAST時刻が不明</td><td data-l="直し方">「今日のNAVY2」で本日の区分を自動表示（LASTは断定しない）</td></tr>
         <tr><td>初回クーポン</td><td data-l="現在の表記">ALL TIME ファースト<span class="nb">¥2,200</span>／団体歓迎</td><td data-l="食い違い">対象・併用・混雑時条件が読み取りにくい</td><td data-l="直し方">条件を明記したクーポンカード＋提示画面</td></tr>
-        <tr><td>公式情報</td><td data-l="現在の表記"><span class="nb">グループページ</span>＋ポケパラ＋<span class="nb">SNS3種</span></td><td data-l="食い違い">検索結果が分散し、最新情報の正が分からない</td><td data-l="直し方">自社サイトを「正」とし、全媒体から集約</td></tr>
+        <tr><td>公式情報</td><td data-l="現在の表記"><span class="nb">グループページ</span>＋<span class="nb">ポケパラ</span>＋<span class="nb">SNS3種</span></td><td data-l="食い違い">検索結果が分散し、<span class="nb">最新情報の正が</span>分からない</td><td data-l="直し方">自社サイトを<span class="nb">「正」とし</span>、全媒体から集約</td></tr>
         <tr><td>求人</td><td data-l="現在の表記">求人媒体に掲載（衣装選択・ノルマなし等）</td><td data-l="食い違い">条件の真偽を店の言葉で確認できない</td><td data-l="直し方">店公式の求人ページで条件と雰囲気を保証</td></tr>
       </tbody>
     </table>
@@ -686,11 +689,11 @@ td a:hover{text-decoration:underline}
   <div class="sec-head">
     <span class="no">03 — WHY A WEBSITE</span>
     <h2>Web<span class="nb">サイトが必要な理由</span></h2>
-    <p>ポケパラとSNSは「見つけてもらう」場所としては優秀です。欠けているのは、見つけた人が比べて、安心して、来店を決める場所。その6つの役割を整理しました。</p>
+    <p><span class="nb">ポケパラ</span>とSNSは「見つけてもらう」場所としては優秀です。欠けているのは、見つけた人が比べて、安心して、来店を決める場所。その6つの役割を整理しました。</p>
   </div>
 
   <div class="funnel" aria-label="来店までの流れ">
-    <div class="step"><b>見つける</b><span>ポケパラ・SNS・検索</span></div><span class="arr">→</span>
+    <div class="step"><b>見つける</b><span><span class="nb">ポケパラ</span>・SNS・検索</span></div><span class="arr">→</span>
     <div class="step"><b>比べる</b><span>料金・雰囲気・推し</span></div><span class="arr">→</span>
     <div class="step"><b>決める</b><span>総額と行き方が分かる</span></div><span class="arr">→</span>
     <div class="step"><b>来る</b><span>クーポン・予約・アクセス</span></div><span class="arr">→</span>
@@ -702,7 +705,7 @@ td a:hover{text-decoration:underline}
     <article class="card reason rv"><span class="rn">01</span><h3>検索で「決める場所」を持つ</h3><p>「横浜 コンカフェ」「横浜駅 メイドカフェ」で調べた人は、比較記事の次に<b>店の公式ページ</b>で最終判断をします。今はその受け皿がグループ共通ページしかなく、NAVY2の世界観も最新料金も語れていません。</p></article>
     <article class="card reason rv"><span class="rn">02</span><h3>料金不安を、その場で消す</h3><p>初回客の最大の壁は「結局いくら？」。SC・TAX別、自動延長、旧表記の残存が不安を増幅しています。<b>総額シミュレーターと<span class="nb">初回¥2,200</span>の明示</b>で、入店前の心理的コストを下げられます。</p></article>
     <article class="card reason rv"><span class="rn">03</span><h3>世界観を来店前に体験させる</h3><p>円盤カウンター、ブルーライト、宇宙×メイドロイドの衣装。この店の価値は写真と動きで伝わります。ポータルの定型枠では表現できない<b>「宇宙船に乗り込む」体験</b>を、サイトの第一画面で届けられます。</p></article>
-    <article class="card reason rv"><span class="rn">04</span><h3>推し・出勤・イベントを集約する</h3><p>お給仕リストはX、プロフィールはInstagram、動画はTikTok、ブログはポケパラ。<b>推し活の情報が<span class="nb">4か所</span>に分散</b><span class="nb">しています。</span>サイトに集約すれば、イベント告知から来店予約まで一本道になります。</p></article>
+    <article class="card reason rv"><span class="rn">04</span><h3>推し・出勤・イベントを集約する</h3><p>お給仕リストはX、プロフィールはInstagram、動画はTikTok、ブログは<span class="nb">ポケパラ</span>。<b>推し活の情報が<span class="nb">4か所</span>に分散</b><span class="nb">しています。</span>サイトに集約すれば、イベント告知から来店予約まで一本道になります。</p></article>
     <article class="card reason rv"><span class="rn">05</span><h3>女性・団体・昼の客層を取りに行く</h3><p>女性半額、<span class="nb">土日祝14時開店</span>、<span class="nb">30席</span>で団体歓迎——設計は揃っているのに、訴求先に届いていません。<b>客層別ページとクーポン導線</b>で、常連以外のパイを広げられます。</p></article>
     <article class="card reason rv"><span class="rn">06</span><h3>求人の「公式の保証」になる</h3><p>選べる衣装や働きやすさの条件は求人媒体の言葉のままです。<b>店公式ページで条件と職場の雰囲気を保証</b>できれば、応募前の不安が減り、体入の質も上がります。</p></article>
   </div>
@@ -761,7 +764,7 @@ td a:hover{text-decoration:underline}
       <ul>
         <li><b>STEP 1：方向決定</b> — <span class="nb">5パターン</span>から土台を選び、確認事項の回答をもらう</li>
         <li><b>STEP 2：本制作</b> — 推奨構成でサイトを構築し、料金・出勤・イベントを店側で更新できる形にする</li>
-        <li><b>STEP 3：集約と告知</b> — ポケパラ・SNS・グループページから新サイトへリンクし、「公式の正」を一本化する</li>
+        <li><b>STEP 3：集約と告知</b> — <span class="nb">ポケパラ</span>・SNS・グループページから新サイトへリンクし、<span class="nb">「公式の正」を</span>一本化する</li>
       </ul>
       <p class="note">本資料の写真は店舗の公開素材をもとにした提案用です。実写でない画像には「イラスト／イメージ」と明記し、公開時は店舗の許諾を得た素材に差し替えます。</p>
       <div class="cta-row"><a class="btn btn-pink" href="#patterns">パターンをもう一度見る</a><a class="btn" style="background:var(--navy2);color:#fff" href="tel:0453143736">店舗へ電話 <span class="nb">045-314-3736</span></a></div>
@@ -773,15 +776,15 @@ td a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <p style="margin-top:0"><b style="color:var(--ink)">NAVY2</b>　横浜市西区<span class="nb">南幸2-7-3</span> <span class="nb">小安ビル4F</span>（<span class="nb">横浜駅西口</span> <span class="nb">徒歩3分</span>）／TEL <a href="tel:0453143736"><span class="nb">045-314-3736</span></a>／火〜金 <span class="nb">16:00〜LAST</span>・土日祝 <span class="nb">14:00〜LAST</span>・<span class="nb">月曜定休</span></p>
+    <p style="margin-top:0"><b style="color:var(--ink)">NAVY2</b>　<span class="nb">横浜市西区南幸2-7-3 小安ビル4F</span>（<span class="nb">横浜駅西口</span> <span class="nb">徒歩3分</span>）／TEL <a href="tel:0453143736"><span class="nb">045-314-3736</span></a>／火〜金 <span class="nb">16:00〜LAST</span>・土日祝 <span class="nb">14:00〜LAST</span>・<span class="nb">月曜定休</span></p>
     <p><b style="color:var(--ink)">出典・確認先</b>（<span class="nb">2027年1月1日</span>確認）</p>
     <ul class="src">
-      <li>ポケパラ店舗ページ：<a href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/">https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/</a></li>
+      <li><span class="nb">ポケパラ</span>店舗ページ：<a href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/">https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/</a></li>
       <li>グループ公式ページ：<a href="https://www.princegroup.jp/kanagawa/y-conceptcafe/">https://www.princegroup.jp/kanagawa/y-conceptcafe/</a></li>
       <li>横浜<span class="nb">コンカフェ</span>紹介（<span class="nb">2026年版</span>）：<a href="https://yoikatsu.jp/column/yokohama-concafe-osusume/">https://yoikatsu.jp/column/yokohama-concafe-osusume/</a></li>
       <li>神奈川<span class="nb">コンカフェ</span>紹介：<a href="https://con-girl.com/articles/260/">https://con-girl.com/articles/260/</a></li>
     </ul>
-    <p>横浜コンカフェ人気ランキング週間1位はポケパラ集計（<span class="nb">2026年11月20日〜26日</span>）によるものです。料金・営業時間・求人条件は媒体間で表記が異なるため、本資料では「要確認」と明記<span class="nb">しています。</span>最終決定は店舗確認のうえ<span class="nb">行ってください。</span>本ページは提案用デザイン案であり、公式サイトでは<span class="nb">ありません。</span></p>
+    <p>横浜コンカフェ人気ランキング週間1位は<span class="nb">ポケパラ</span>集計（<span class="nb">2026年11月20日〜26日</span>）によるものです。料金・営業時間・求人条件は媒体間で表記が異なるため、本資料では「要確認」と明記<span class="nb">しています。</span>最終決定は店舗確認のうえ<span class="nb">行ってください。</span>本ページは提案用デザイン案であり、公式サイトでは<span class="nb">ありません。</span></p>
   </div>
 </footer>
 
@@ -791,7 +794,7 @@ td a:hover{text-decoration:underline}
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   /* 動的文でも金額・時刻・人数などの数字＋単位を途中で割らない（文言は不変） */
   function nb(t){
-    return t.replace(/(1人あたり約¥[\d,]+|¥[\d,]+×\d+人|SC15%・TAX10%|(?:男性|女性|初回|約)?¥[\d,]+|04昼から・気軽|徒歩3分|横浜駅西口|南幸2-7-3|小安ビル4F|045-314-3736|\d{1,2}:\d{2}(?:〜LAST| OPEN)?|月曜定休|5パターン|(?:男性|女性)?\d+人|\d+時間分)/g,
+    return t.replace(/(1人あたり約¥[\d,]+|¥[\d,]+×\d+人|SC15%・TAX10%|(?:男性|女性|初回|約)?¥[\d,]+|04昼から・気軽|徒歩3分|横浜駅西口|南幸2-7-3 小安ビル4F|南幸2-7-3|小安ビル4F|ネイビーツー|ポケパラ|集まる|045-314-3736|\d{1,2}:\d{2}(?:〜LAST| OPEN)?|月曜定休|5パターン|(?:男性|女性)?\d+人|\d+時間分)/g,
       '<span class="nb">$1</span>');
   }
 
