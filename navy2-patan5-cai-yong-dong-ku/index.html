@@ -25,6 +25,9 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;line-height:1.35;margin:0;text-wrap:balance}
 .nb{display:inline-block;white-space:nowrap}
+.addr{white-space:nowrap}
+@media(max-width:760px){.req .addr{white-space:normal}}
+@media(max-width:344px){.addr{white-space:normal}}
 .trust .nb{font-size:inherit;color:inherit}
 .field label{justify-content:flex-start}
 .field label output{margin-left:auto}
@@ -512,7 +515,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
         <span class="amount">1,500<small>〜</small>2,000<small>円〜</small></span>
         <span class="plus">＋<span class="nb">各種バック</span>・<span class="nb">昇給</span>あり</span>
       </div>
-      <p class="pay-note">※<span class="nb">求人バナー</span>の表記。<span class="nb">体験入店</span>ページでは「体入・入店ともに<span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」と掲載されており、表記が異なるため<span class="nb">要確認</span>です。<span class="nb">応募年齢</span>も<span class="nb">18歳以上</span>／<span class="nb">20歳以上</span>の両表記があり、<span class="nb">要確認</span>です。</p>
+      <p class="pay-note">※<span class="nb">求人バナー</span>の表記。<span class="nb">体験入店</span>ページでは「<span class="nb">体入・入店ともに</span><span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」と掲載されており、表記が異なるため<span class="nb">要確認</span>です。<span class="nb">応募年齢</span>も<span class="nb">18歳以上</span>／<span class="nb">20歳以上</span>の両表記があり、<span class="nb">要確認</span>です。</p>
       <div class="hero-cta">
         <a class="btn btn-navy" href="#pay"><svg aria-hidden="true"><use href="#i-yen"/></svg>給与を見る</a>
         <a class="btn btn-line" href="https://lin.ee/VnF0JCJi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>応募する<svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a>
@@ -599,7 +602,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
         <span class="qno">Q2 — 時給</span>
         <h3>時給はいくら？</h3>
         <span class="ans"><span class="nb">1,500〜2,000円〜</span><span class="warn"><span class="nb">要確認</span></span></span>
-        <p><span class="nb">求人バナー</span>は「時給<span class="nb">1,500〜2,000円</span>」、<span class="nb">体入ページ</span>は「体入・入店ともに<span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」。あなたの時給とバックの内訳は面接時に<span class="nb">要確認</span>です。</p>
+        <p><span class="nb">求人バナー</span>は「時給<span class="nb">1,500〜2,000円</span>」、<span class="nb">体入ページ</span>は「<span class="nb">体入・入店ともに</span><span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」。あなたの時給とバックの内訳は面接時に<span class="nb">要確認</span>です。</p>
       </article>
       <article class="qa reveal">
         <span class="qno">Q3 — 最低日数</span>
@@ -638,7 +641,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
           <input type="range" id="days" min="1" max="6" step="1" value="3">
         </div>
         <div class="field">
-          <label>時給（<span class="nb">求人バナー</span>表記 <span class="nb">1,500〜2,000円</span>）</label>
+          <label><span><span class="nb">時給（求人バナー表記</span> <span class="nb">1,500〜2,000円）</span></span></label>
           <div class="seg" role="group" aria-label="時給を選ぶ">
             <button type="button" data-wage="1500" aria-pressed="false">1,500円</button>
             <button type="button" data-wage="1750" aria-pressed="false">1,750円</button>
@@ -709,7 +712,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
     </div>
     <div class="bene-grid">
       <article class="bene reveal"><div class="ic ic-yellow"><svg aria-hidden="true"><use href="#i-yen"/></svg></div>
-        <div><h3><span class="nb">日払い</span>OK・体入は<span class="nb">全額日払い</span></h3><p><span class="nb">ポケパラ</span>からの応募で<span class="nb">体験入店</span>は<span class="nb">全額日払い</span>。入店後も<span class="nb">日払い</span>可能で、急な出費にも安心。</p></div></article>
+        <div><h3><span class="nb">日払いOK・体入は</span><span class="nb">全額日払い</span></h3><p><span class="nb">ポケパラ</span>からの応募で<span class="nb">体験入店</span>は<span class="nb">全額日払い</span>。入店後も<span class="nb">日払い</span>可能で、急な出費にも安心。</p></div></article>
       <article class="bene reveal"><div class="ic ic-pink"><svg aria-hidden="true"><use href="#i-heart"/></svg></div>
         <div><h3><span class="nb">ノルマ・罰金</span>一切なし</h3><p>「楽しく在籍してほしいから」と<span class="nb">ノルマ</span>はなし。<span class="nb">キャスト同士</span>でギスギスしない、<span class="nb">協力</span>し合える<span class="nb">雰囲気</span>です。</p></div></article>
       <article class="bene reveal"><div class="ic ic-blue"><svg aria-hidden="true"><use href="#i-train"/></svg></div>
@@ -717,7 +720,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
       <article class="bene reveal"><div class="ic ic-navy"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
         <div><h3><span class="nb">連絡先の交換</span>は一切なし</h3><p>お客様との<span class="nb">連絡先交換</span>は一切なしというルール。<span class="nb">プライベート</span>を守りながら働けます。</p></div></article>
       <article class="bene reveal"><div class="ic ic-pink"><svg aria-hidden="true"><use href="#i-spark"/></svg></div>
-        <div><h3>髪・<span class="nb">ネイル</span>自由＋美容特典</h3><p><span class="nb">髪型・髪色</span>・<span class="nb">ネイル・ピアス</span>自由。系列の<span class="nb">美容クリニック</span>と提携し、施術が通常より<span class="nb">50％オフ</span>になる特典も（求人ページ掲載）。</p></div></article>
+        <div><h3>髪・<span class="nb">ネイル</span>自由＋美容特典</h3><p><span class="nb">髪型・髪色・</span><span class="nb">ネイル・ピアス自由</span>。系列の<span class="nb">美容クリニック</span>と提携し、施術が通常より<span class="nb">50％オフ</span>になる特典も（求人ページ掲載）。</p></div></article>
       <article class="bene reveal"><div class="ic ic-blue"><svg aria-hidden="true"><use href="#i-cal"/></svg></div>
         <div><h3><span class="nb">週1日〜</span>・<span class="nb">短期</span>・<span class="nb">短時間</span>OK</h3><p><span class="nb">週1日から</span>、<span class="nb">1日3時間以内</span>の<span class="nb">短時間</span>、<span class="nb">短期</span>もOK。時間・曜日は<span class="nb">応相談</span>で、<span class="nb">プライベート</span>優先のシフトが組めます。</p></div></article>
     </div>
@@ -770,7 +773,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
         <div class="flow-track" id="flowTrack">
           <article class="flow-card active" data-time="15:30" data-title="出勤・お着替え">
             <time>15:30</time><h3>出勤・お着替え</h3>
-            <p><span class="nb">横浜駅西口</span>から<span class="nb">徒歩3分</span>。南幸2-7-3 <span class="nb">小安ビル4F</span>に到着したら、<span class="nb">貸出衣装</span>に着替えて<span class="nb">ヘアメイク</span>を整えます。<span class="nb">髪色</span>や<span class="nb">ネイル</span>は自由なので、自分らしいスタイルで。</p>
+            <p><span class="nb">横浜駅西口</span>から<span class="nb">徒歩3分</span>。<span class="nb">南幸2-7-3 小安ビル4F</span>に到着したら、<span class="nb">貸出衣装</span>に着替えて<span class="nb">ヘアメイク</span>を整えます。<span class="nb">髪色</span>や<span class="nb">ネイル</span>は自由なので、自分らしいスタイルで。</p>
           </article>
           <article class="flow-card" data-time="16:00" data-title="オープン・お給仕スタート">
             <time>16:00</time><h3>オープン・<span class="nb">お給仕</span>スタート</h3>
@@ -827,13 +830,13 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
       <table>
         <tr><th>職種</th><td><span class="nb">カウンターレディ</span>（メイド／<span class="nb">男装執事キャスト</span>）</td></tr>
         <tr><th>給与</th><td>時給<span class="nb">1,500〜2,000円〜</span>＋<span class="nb">各種バック</span>・<span class="nb">深夜手当</span>あり<span class="warn"><span class="nb">表記要確認</span></span>
-          <span class="sub"><span class="nb">求人バナー</span>は「時給<span class="nb">1,500-2,000円</span>」、<span class="nb">体入ページ</span>は「体入・入店ともに<span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」と掲載。<span class="nb">昇給</span>は上限なし（<span class="nb">店舗</span>ニュース）。<span class="nb">日払い</span>OK。</span></td></tr>
+          <span class="sub"><span class="nb">求人バナー</span>は「時給<span class="nb">1,500-2,000円</span>」、<span class="nb">体入ページ</span>は「<span class="nb">体入・入店ともに</span><span class="nb">時給2,000円〜</span>＋<span class="nb">各種バック</span>」と掲載。<span class="nb">昇給</span>は上限なし（<span class="nb">店舗</span>ニュース）。<span class="nb">日払い</span>OK。</span></td></tr>
         <tr><th><span class="nb">応募資格</span></th><td><span class="nb">満18歳以上</span><span class="nb">（高校生不可）</span>・<span class="nb">未経験者歓迎</span>・<span class="nb">Wワーク歓迎</span><span class="warn"><span class="nb">表記要確認</span></span>
           <span class="sub"><span class="nb">求人バナー</span>は「<span class="nb">満18歳以上</span><span class="nb">（高校生不可）」</span>、<span class="nb">体入ページ</span>は「<span class="nb">20歳以上</span>」と掲載されています。応募時にご確認ください。</span></td></tr>
         <tr><th><span class="nb">勤務時間</span></th><td><span class="nb">火〜金</span>16:00〜LAST／<span class="nb">土日祝</span>14:00〜LAST<span class="sub"><span class="nb">週1日〜</span>OK、<span class="nb">1日3時間以内</span>の<span class="nb">短時間</span>・<span class="nb">短期</span>もOK。時間・曜日は<span class="nb">応相談</span>。<span class="nb">終電上がり</span>OK。</span></td></tr>
         <tr><th>定休日</th><td><span class="nb">月曜定休</span><span class="sub"><span class="nb">年末年始</span>など、時期により休まず営業する場合があります。</span></td></tr>
-        <tr><th>待遇</th><td><span class="nb">日払い</span>OK／<span class="nb">送りあり</span>／<span class="nb">オリジナル制服</span>貸出／<span class="nb">ノルマ・罰金なし</span>／<span class="nb">髪型・髪色</span>・<span class="nb">ネイル・ピアス</span>自由／<span class="nb">連絡先交換</span>なし／<span class="nb">福利厚生</span>・<span class="nb">提携先割引</span>あり</td></tr>
-        <tr><th><span class="nb">勤務地</span></th><td><span class="nb">神奈川県横浜市西区南幸2-7-3</span> <span class="nb">小安ビル4F</span><span class="sub"><span class="nb">横浜駅西口</span>から<span class="nb">徒歩3分</span>（<span class="nb">京浜東北・根岸線</span>／<span class="nb">横須賀線</span>／<span class="nb">東急東横線</span>「<span class="nb">横浜駅</span>」）</span></td></tr>
+        <tr><th>待遇</th><td><span class="nb">日払い</span>OK／<span class="nb">送りあり</span>／<span class="nb">オリジナル制服</span>貸出／<span class="nb">ノルマ・罰金なし</span>／<span class="nb">髪型・髪色・</span><span class="nb">ネイル・ピアス自由</span>／<span class="nb">連絡先交換</span>なし／<span class="nb">福利厚生</span>・<span class="nb">提携先割引</span>あり</td></tr>
+        <tr><th><span class="nb">勤務地</span></th><td><span class="addr"><span class="nb">神奈川県横浜市西区</span><span class="nb">南幸2-7-3</span> <span class="nb">小安ビル4F</span></span><span class="sub"><span class="nb">横浜駅西口</span>から<span class="nb">徒歩3分</span>（<span class="nb">京浜東北・根岸線</span>／<span class="nb">横須賀線</span>／<span class="nb">東急東横線</span>「<span class="nb">横浜駅</span>」）</span></td></tr>
         <tr><th><span class="nb">応募方法</span></th><td><span class="nb">求人LINE</span>・電話・<span class="nb">ポケパラ体入</span>から<span class="sub"><span class="nb">求人窓口</span>：<span class="nb">080-7324-0208</span>／<span class="nb">店舗</span>：<span class="nb">045-314-3736</span></span></td></tr>
       </table>
     </div>
@@ -857,7 +860,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
         <div class="a"><span class="nb">週1日から</span>OKです（募集要項では<span class="nb">週2日〜</span>、求人の特徴では<span class="nb">週1日から</span>OKと掲載）。<span class="nb">1日3時間以内</span>の<span class="nb">短時間</span>や<span class="nb">短期</span>も可能で、時間・曜日は相談して決められます。</div>
       </details>
       <details>
-        <summary><span class="q">Q</span><span class="nb">お給料</span>はいつもらえますか？<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+        <summary><span class="q">Q</span><span><span class="nb">お給料はいつ</span><span class="nb">もらえますか？</span></span><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
         <div class="a"><span class="nb">日払い</span>OKです。<span class="nb">ポケパラ</span>からの応募では、<span class="nb">体験入店</span>の<span class="nb">お給料</span>が<span class="nb">全額日払い</span>になります。時給に<span class="nb">各種バック</span>や<span class="nb">深夜手当</span>がプラスされ、<span class="nb">昇給</span>に上限はありません。</div>
       </details>
       <details>
@@ -903,7 +906,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
     <div class="steps">
       <div class="step reveal"><span class="num">STEP 01</span><h3>LINE・電話で応募</h3><p><span class="nb">求人LINE</span>からメッセージ、または<span class="nb">求人窓口</span>へお電話。気になることはこの時点で何でも聞けます。</p></div>
       <div class="step reveal"><span class="num">STEP 02</span><h3><span class="nb">面接・店舗見学</span></h3><p><span class="nb">横浜駅西口</span>から<span class="nb">徒歩3分</span>。お店の<span class="nb">雰囲気</span>を見ながら、シフトや給与の条件をすり合わせます。</p></div>
-      <div class="step reveal"><span class="num">STEP 03</span><h3><span class="nb">体験入店</span></h3><p><span class="nb">ポケパラ</span>からの応募なら体入は<span class="nb">全額日払い</span>。衣装を着て、実際の働き方を体験してから決められます。</p></div>
+      <div class="step reveal"><span class="num">STEP 03</span><h3><span class="nb">体験入店</span></h3><p><span class="nb">ポケパラ</span>からの応募なら<span class="nb">体入は全額日払い</span>。衣装を着て、実際の働き方を体験してから決められます。</p></div>
     </div>
     <div class="apply-cta reveal">
       <a class="btn btn-line" href="https://lin.ee/VnF0JCJi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg><span class="nb">求人LINE</span>から応募する</a>
@@ -916,8 +919,8 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
 
 <footer>
   <div class="wrap">
-    <div><b>NAVY2</b>　<span class="nb">コンセプトカフェ</span>NAVY2（ネイビーツー）キャスト採用</div>
-    <p><span class="nb">神奈川県横浜市西区南幸2-7-3</span> <span class="nb">小安ビル4F</span>（<span class="nb">横浜駅西口</span> <span class="nb">徒歩3分</span>）／<span class="nb">火〜金</span>16:00〜LAST・<span class="nb">土日祝</span>14:00〜LAST／<span class="nb">月曜定休</span></p>
+    <div><b>NAVY2</b>　<span class="nb">コンセプトカフェ</span>NAVY2<span class="nb">（ネイビーツー）</span>キャスト採用</div>
+    <p><span class="addr"><span class="nb">神奈川県横浜市西区</span><span class="nb">南幸2-7-3</span> <span class="nb">小安ビル4F</span></span>（<span class="nb">横浜駅西口</span> <span class="nb">徒歩3分</span>）／<span class="nb">火〜金</span>16:00〜LAST・<span class="nb">土日祝</span>14:00〜LAST／<span class="nb">月曜定休</span></p>
     <div><a class="hub-back" href="../navy2-bi-jiao-habu/"><svg aria-hidden="true"><use href="#i-arr"/></svg>比較ハブに戻る</a></div>
     <div class="links">
       <a href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener"><span class="nb">ポケパラ</span><span class="nb">店舗</span>ページ</a>
