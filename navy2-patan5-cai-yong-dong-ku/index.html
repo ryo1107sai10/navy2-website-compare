@@ -131,6 +131,7 @@ input[type=range]{width:100%;accent-color:var(--pink-d);height:36px;cursor:point
 .sim-result .total{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(2.4rem,6vw,3.4rem);line-height:1.15;position:relative;z-index:1}
 .sim-result .total small{font-size:1.1rem}
 .sim-result .formula{color:#bcd9f2;font-weight:700;font-size:.92rem;position:relative;z-index:1}
+.sim-result .formula .nb{white-space:nowrap}
 .sim-result .back{margin-top:18px;background:rgba(255,255,255,.1);border:1.5px dashed rgba(127,212,247,.6);border-radius:14px;
   padding:12px 16px;font-size:.88rem;font-weight:700;position:relative;z-index:1}
 .sim-note{font-size:.8rem;color:var(--muted);margin-top:16px;font-weight:500}
@@ -642,7 +643,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
       <div class="sim-result" aria-live="polite">
         <span class="cap">月収の目安（時給のみ）</span>
         <span class="total" id="total">¥130,000<small> /月</small></span>
-        <span class="formula" id="formula">時給2,000円 × 5時間 × 週3日 × 約4.33週</span>
+        <span class="formula" id="formula"><span class="nb">時給2,000円</span> <span class="nb">× 5時間</span> <span class="nb">× 週3日</span> <span class="nb">× 約4.33週</span></span>
         <div class="breakdown" aria-label="給与の内訳">
           <div><span>1日あたり</span><b id="bdDay">¥10,000</b></div>
           <div><span>1週間あたり</span><b id="bdWeek">¥30,000</b></div>
@@ -952,7 +953,7 @@ footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
     hoursOut.textContent=h+'時間';
     daysOut.textContent=d+'日';
     total.innerHTML='¥'+fmt(monthly)+'<small> /月</small>';
-    formula.textContent='時給'+fmt(wage)+'円 × '+h+'時間 × 週'+d+'日 × 約4.33週';
+    formula.innerHTML='<span class="nb">時給'+fmt(wage)+'円</span> <span class="nb">× '+h+'時間</span> <span class="nb">× 週'+d+'日</span> <span class="nb">× 約4.33週</span>';
     if(bdDay)bdDay.textContent='¥'+fmt(perDay);
     if(bdWeek)bdWeek.textContent='¥'+fmt(perWeek);
     if(bdMonth)bdMonth.textContent='¥'+fmt(monthly);
