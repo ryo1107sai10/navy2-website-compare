@@ -408,6 +408,37 @@ nav.main a.active{background:var(--pale);color:var(--pink-d)}
   .flow-card,.flow-sticky .fs-bar i,.btn .arr{transition:none}
   .flow-track{scroll-behavior:auto}
 }
+
+/* ===== v4: fixed header / bottom bar clearance + back-to-hub links ===== */
+:root{--header-h:64px}
+html{scroll-padding-top:calc(var(--header-h) + 18px)}
+main [id]{scroll-margin-top:calc(var(--header-h) + 18px)}
+/* extra breathing room so the Q&A lead-in line and the pay amount
+   can always scroll clear of the sticky header / fixed bottom bar */
+.qa-sec{padding-bottom:44px}
+.qa-next{margin-bottom:6px}
+.sim-sec{padding-top:88px}
+.hub-back-row{position:relative;z-index:1;margin-bottom:22px}
+.hub-back{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:900;
+  font-size:.92rem;color:var(--navy);background:#fff;border:2px solid var(--navy);
+  border-radius:999px;padding:10px 20px;min-height:44px;box-shadow:0 6px 16px rgba(11,68,120,.14);
+  transition:transform .18s ease,background .18s ease,color .18s ease}
+.hub-back svg{width:18px;height:18px;flex:none;transform:rotate(180deg);transition:transform .18s ease}
+.hub-back:hover{background:var(--navy);color:#fff;transform:translateY(-1px)}
+.hub-back:hover svg{transform:rotate(180deg) translateX(3px)}
+footer .hub-back{background:transparent;color:#fff;border-color:var(--sky2);box-shadow:none}
+footer .hub-back:hover{background:var(--sky2);color:var(--deep)}
+.hero{padding-top:32px}
+@media(max-width:760px){
+  html{scroll-padding-bottom:calc(100px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  body{padding-bottom:calc(100px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  footer{padding-bottom:calc(56px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .hero{padding-top:24px}
+  .hub-back-row{margin-bottom:18px}
+  .qa-sec{padding-bottom:36px}
+  .sim-sec{padding-top:64px}
+}
+@media(prefers-reduced-motion:reduce){.hub-back,.hub-back svg{transition:none}}
 </style>
 </head>
 <body>
@@ -461,6 +492,9 @@ nav.main a.active{background:var(--pale);color:var(--pink-d)}
 <!-- HERO -->
 <div class="hero">
   <canvas class="stardust" data-stars="18" aria-hidden="true"></canvas>
+  <div class="wrap hub-back-row">
+    <a class="hub-back" href="../navy2-bi-jiao-habu/"><svg aria-hidden="true"><use href="#i-arr"/></svg>比較ハブに戻る</a>
+  </div>
     <div class="wrap hero-grid">
     <div>
       <span class="hero-badge"><span class="dot"></span><span class="nb">新規キャスト積極採用中</span><span class="nb">｜男装キャストも募集中</span></span>
@@ -877,6 +911,7 @@ nav.main a.active{background:var(--pale);color:var(--pink-d)}
   <div class="wrap">
     <div><b>NAVY2</b>　コンセプトカフェNAVY2（ネイビーツー）キャスト採用</div>
     <p>神奈川県横浜市西区南幸2-7-3 小安ビル4F（横浜駅西口 徒歩3分）／火〜金16:00〜LAST・土日祝14:00〜LAST／月曜定休</p>
+    <div><a class="hub-back" href="../navy2-bi-jiao-habu/"><svg aria-hidden="true"><use href="#i-arr"/></svg>比較ハブに戻る</a></div>
     <div class="links">
       <a href="https://www.pokepara.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラ店舗ページ</a>
       <a href="https://www.pokepara-tainew.jp/kanagawa/m21/a10300/shop16120/" target="_blank" rel="noopener">ポケパラ体入 求人ページ</a>
