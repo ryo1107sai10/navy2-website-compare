@@ -139,7 +139,7 @@ section{padding:56px 0 10px;scroll-margin-top:76px}
 .pcard-info h3{margin:2px 0 0;font-size:1.5rem;line-height:1.35}
 .spec{display:grid;gap:8px;margin:0}
 .spec div{display:grid;grid-template-columns:104px 1fr;gap:12px;border-top:1px dashed var(--line);padding-top:8px}
-.spec dt{font-weight:900;font-size:.86rem;color:var(--blue);display:flex;gap:6px;align-items:flex-start}
+.spec dt{font-weight:900;font-size:.86rem;color:var(--blue);display:flex;gap:6px;align-items:flex-start;white-space:nowrap}
 .spec dt svg{width:17px;height:17px;margin-top:3px}
 .spec dd{margin:0;font-size:.95rem}
 .spec dd b{font-weight:900}
@@ -148,7 +148,7 @@ section{padding:56px 0 10px;scroll-margin-top:76px}
 .tags span.on{background:#ffe4f1;border-color:#ff9ecb;color:#c2185b}
 @media (prefers-color-scheme: dark){.tags span.on{background:#4a1030;color:#f9a8d4;border-color:#ff7eb6}}
 .pcard-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
-.open-btn{background:var(--navy2);color:#fff;box-shadow:0 10px 26px rgba(18,35,94,.3);flex:1 1 220px}
+.open-btn{background:var(--navy2);color:#fff;box-shadow:0 10px 26px rgba(18,35,94,.3);flex:1 1 220px;white-space:nowrap}
 @media (prefers-color-scheme: dark){.open-btn{background:var(--blue)}}
 .tel-btn{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
 
@@ -228,6 +228,11 @@ td a:hover{text-decoration:underline}
   .cards{grid-template-columns:1fr}
   .grid3{grid-template-columns:1fr 1fr}
   .sim-grid{grid-template-columns:1fr 1fr}
+}
+/* ナビが2行に折れる幅では固定をやめ、スクロール中の内容を覆わない */
+@media (max-width:720px){
+  .nav{position:static}
+  section{scroll-margin-top:16px}
 }
 @media (max-width:600px){
   .wrap{padding:0 16px}
@@ -420,14 +425,14 @@ td a:hover{text-decoration:underline}
         <dl class="spec">
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-3.6 3.6-5.4 7-5.4s6 1.8 7 5.4"/></svg>対象</dt>
             <dd>初めての来店客・世界観で店を選ぶ人・遠征客</dd></div>
-          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明するもの</dt>
+          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明</dt>
             <dd>円盤カウンターの<b>実写</b>と<b>初回¥2,200</b>。「すごい空間に、この値段で入れる」という来店の根拠</dd></div>
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>料金・時間</dt>
             <dd>初回<b>¥2,200</b>／60分（SC15%・TAX10%別）・火〜金16:00〜LAST、土日祝14:00〜LAST</dd></div>
         </dl>
         <div class="tags"><span data-tag="purpose:first">初めて</span><span data-tag="price:first2200">初回¥2,200</span><span data-tag="time:weekday16">平日16:00〜</span><span>ロケ地の空間</span></div>
         <div class="pcard-links">
-          <a class="btn open-btn" href="../navy2-patan1-yu-zhou-chuan-chu-hui/">単体パターン01「宇宙船・初回」を開く →</a>
+          <a class="btn open-btn" href="../navy2-patan1-yu-zhou-chuan-chu-hui/" aria-label="単体パターン01「宇宙船・初回」を開く">単体パターン01を開く →</a>
           <a class="btn tel-btn" href="tel:0453143736">電話</a>
         </div>
       </div>
@@ -451,14 +456,14 @@ td a:hover{text-decoration:underline}
         <dl class="spec">
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-3.6 3.6-5.4 7-5.4s6 1.8 7 5.4"/></svg>対象</dt>
             <dd>推し活・リピーター・イベント目当ての常連</dd></div>
-          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明するもの</dt>
+          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明</dt>
             <dd>在籍<b>40名以上</b>の層の厚さと、分散していた<b>お給仕・イベント情報の集約</b>。来店頻度を上げる根拠</dd></div>
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>料金・時間</dt>
             <dd>男性<b>¥3,300</b>／女性<b>¥1,650</b>・60分（SC15%・TAX10%別）・お給仕／イベント日に合わせて</dd></div>
         </dl>
         <div class="tags"><span data-tag="purpose:oshi">推しを探す</span><span data-tag="price:regular3300">通常¥3,300</span><span data-tag="time:event">お給仕・イベント日</span><span>40名以上</span></div>
         <div class="pcard-links">
-          <a class="btn open-btn" href="../navy2-patan2-meido-kiyasuto/">単体パターン02「メイド・キャスト」を開く →</a>
+          <a class="btn open-btn" href="../navy2-patan2-meido-kiyasuto/" aria-label="単体パターン02「メイド・キャスト」を開く">単体パターン02を開く →</a>
           <a class="btn tel-btn" href="tel:0453143736">電話</a>
         </div>
       </div>
@@ -482,14 +487,14 @@ td a:hover{text-decoration:underline}
         <dl class="spec">
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-3.6 3.6-5.4 7-5.4s6 1.8 7 5.4"/></svg>対象</dt>
             <dd>二次会・誕生日・推し活・女子会の幹事</dd></div>
-          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明するもの</dt>
+          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明</dt>
             <dd><b>30席</b>リング座席図と団体試算例<b>¥29,222</b>（男性6人＋女性2人・60分、SC15%・TAX10%込み）。人数と総額の具体性</dd></div>
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>料金・時間</dt>
             <dd>団体で割る前提の試算つき・土日祝14:00〜LAST／火〜金16:00〜LAST（貸切・予約条件は店舗確認）</dd></div>
         </dl>
         <div class="tags"><span data-tag="purpose:group">団体・二次会</span><span data-tag="price:split">団体で割る</span><span data-tag="time:weekend14">土日祝14:00〜</span><span data-tag="time:weekday16">平日16:00〜</span><span>30席</span></div>
         <div class="pcard-links">
-          <a class="btn open-btn" href="../navy2-patan3-guang-idian-nei-tuan-ti/">単体パターン03「広い店内・団体」を開く →</a>
+          <a class="btn open-btn" href="../navy2-patan3-guang-idian-nei-tuan-ti/" aria-label="単体パターン03「広い店内・団体」を開く">単体パターン03を開く →</a>
           <a class="btn tel-btn" href="tel:0453143736">電話</a>
         </div>
       </div>
@@ -513,14 +518,14 @@ td a:hover{text-decoration:underline}
         <dl class="spec">
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-3.6 3.6-5.4 7-5.4s6 1.8 7 5.4"/></svg>対象</dt>
             <dd>女性同士・昼利用・1人客・コンカフェ初心者</dd></div>
-          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明するもの</dt>
+          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明</dt>
             <dd>土日祝<b>14:00 OPEN</b>と女性<b>¥1,650</b>、そして<b>総額シミュレーター</b>。「入りにくさ」と「料金不安」を同時に消す根拠</dd></div>
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>料金・時間</dt>
             <dd>女性<b>¥1,650</b>／初回<b>¥2,200</b>・60分（SC15%・TAX10%別）・土日祝14:00〜LAST、月曜定休</dd></div>
         </dl>
         <div class="tags"><span data-tag="purpose:daytime">昼から</span><span data-tag="price:female1650">女性¥1,650</span><span data-tag="price:first2200">初回¥2,200</span><span data-tag="time:weekend14">土日祝14:00〜</span></div>
         <div class="pcard-links">
-          <a class="btn open-btn" href="../navy2-patan4-zhou-kara-qi-qing/">単体パターン04「昼から・気軽」を開く →</a>
+          <a class="btn open-btn" href="../navy2-patan4-zhou-kara-qi-qing/" aria-label="単体パターン04「昼から・気軽」を開く">単体パターン04を開く →</a>
           <a class="btn tel-btn" href="tel:0453143736">電話</a>
         </div>
       </div>
@@ -544,14 +549,14 @@ td a:hover{text-decoration:underline}
         <dl class="spec">
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-3.6 3.6-5.4 7-5.4s6 1.8 7 5.4"/></svg>対象</dt>
             <dd>応募・体験入店を検討中のキャスト候補</dd></div>
-          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明するもの</dt>
+          <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>証明</dt>
             <dd>選べる衣装・駅<b>徒歩3分</b>・ドラマ<b>ロケ地</b>の店内。求人媒体任せにしない「店公式の保証」（時給・年齢等の条件は店舗確認のうえ明記）</dd></div>
           <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>料金・時間</dt>
             <dd>稼ぐ側の案。シフト・給与目安は単体パターンのシミュレーションで確認（条件は要確認）</dd></div>
         </dl>
         <div class="tags"><span data-tag="purpose:work">働く</span><span data-tag="time:shift">シフト（働く）</span><span>選べる衣装</span><span>徒歩3分</span></div>
         <div class="pcard-links">
-          <a class="btn open-btn" href="../navy2-patan5-cai-yong-dong-ku/">単体パターン05「採用・働く」を開く →</a>
+          <a class="btn open-btn" href="../navy2-patan5-cai-yong-dong-ku/" aria-label="単体パターン05「採用・働く」を開く">単体パターン05を開く →</a>
           <a class="btn tel-btn" href="tel:0453143736">電話</a>
         </div>
       </div>
